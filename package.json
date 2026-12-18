@@ -24,7 +24,7 @@
     "dedent": "^1.7.2",
     "markdown-escape": "^2.0.0",
     "prettier": "^3.10.3",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "web-features": "^3.50.0"
   }

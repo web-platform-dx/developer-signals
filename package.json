@@ -26,6 +26,6 @@
     "prettier": "^3.10.3",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2",
-    "web-features": "^3.50.0"
+    "web-features": "^3.51.0"
   }
 }
